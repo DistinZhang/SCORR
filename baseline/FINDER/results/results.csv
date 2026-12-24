@@ -1,0 +1,145 @@
+cost,budget_ratio,network,method,N,LCC,LCC_over_N,time_s,status,timing_scope,source_LCC,time_limit_s,admission_status
+unit,0.05,moreno_train_train,FINDER,64,59,0.921875,0.25481247901916504,plotted,source-reported runtime; not prefix-scaled,59,86400,included
+unit,0.05,foodweb-baydry,FINDER,128,122,0.953125,4.459460020065308,plotted,source-reported runtime; not prefix-scaled,122,86400,included
+unit,0.05,foodweb-baywet,FINDER,128,122,0.953125,4.394801378250122,plotted,source-reported runtime; not prefix-scaled,122,86400,included
+unit,0.05,maayan-foodweb,FINDER,183,144,0.7868852459016393,1.0047202110290527,plotted,source-reported runtime; not prefix-scaled,144,86400,included
+unit,0.05,econ-wm1,FINDER,260,229,0.8807692307692307,0.7555098533630371,plotted,source-reported runtime; not prefix-scaled,229,86400,included
+unit,0.05,dimacs10-celegansneural,FINDER,297,283,0.9528619528619529,5.525807857513428,plotted,source-reported runtime; not prefix-scaled,283,86400,included
+unit,0.05,corruption,FINDER,309,274,0.8867313915857605,5.582651853561401,plotted,source-reported runtime; not prefix-scaled,274,86400,included
+unit,0.05,inf-USAir97,FINDER,332,248,0.7469879518072289,2.180612802505493,plotted,source-reported runtime; not prefix-scaled,248,86400,included
+unit,0.05,london_transport_multiplex_aggr,FINDER,369,180,0.4878048780487805,0.5682704448699951,plotted,source-reported runtime; not prefix-scaled,180,86400,included
+unit,0.05,arenas-meta,FINDER,453,421,0.9293598233995585,2.8896889686584473,plotted,source-reported runtime; not prefix-scaled,421,86400,included
+unit,0.05,moreno_crime_projected,FINDER,754,156,0.20689655172413793,0.7643513679504395,plotted,source-reported runtime; not prefix-scaled,156,86400,included
+unit,0.05,librec-filmtrust-trust,FINDER,874,245,0.2803203661327231,2.5053086280822754,plotted,source-reported runtime; not prefix-scaled,245,86400,included
+unit,0.05,power-eris1176,FINDER,1176,827,0.7032312925170068,1.224400520324707,plotted,source-reported runtime; not prefix-scaled,827,86400,included
+unit,0.05,dimacs10-polblogs,FINDER,1224,1024,0.8366013071895425,6.98190450668335,plotted,source-reported runtime; not prefix-scaled,1024,86400,included
+unit,0.05,eu-powergrid,FINDER,1467,142,0.09679618268575324,3.881606340408325,plotted,source-reported runtime; not prefix-scaled,142,86400,included
+unit,0.05,opsahl-ucsocial,FINDER,1899,1456,0.7667193259610321,0.9845201969146729,plotted,source-reported runtime; not prefix-scaled,1456,86400,included
+unit,0.05,maayan-figeys,FINDER,2239,589,0.2630638677981242,0.44573426246643066,plotted,source-reported runtime; not prefix-scaled,589,86400,included
+unit,0.05,petster-hamster,FINDER,2426,1660,0.6842539159109645,2.3763790130615234,plotted,source-reported runtime; not prefix-scaled,1660,86400,included
+unit,0.05,web-EPA,FINDER,4271,1401,0.328026223366893,0.6401066780090332,plotted,source-reported runtime; not prefix-scaled,1401,86400,included
+unit,0.05,subelj_jung-j_jung-j,FINDER,6120,2828,0.4620915032679739,2.088167905807495,plotted,source-reported runtime; not prefix-scaled,2828,86400,included
+unit,0.05,dblp-cite,FINDER,12591,8811,0.6997855611150822,10.110990285873413,plotted,source-reported runtime; not prefix-scaled,8811,86400,included
+unit,0.05,linux,FINDER,30837,16585,0.5378279339754192,21.32330846786499,plotted,source-reported runtime; not prefix-scaled,16585,86400,included
+unit,0.05,wordnet-words,FINDER,146005,90003,0.6164377932262594,145.33207654953003,plotted,source-reported runtime; not prefix-scaled,90003,86400,included
+unit,0.05,loc-gowalla,FINDER,196591,155857,0.7927982461048573,238.00519323349,plotted,source-reported runtime; not prefix-scaled,155857,86400,included
+unit,0.10,moreno_train_train,FINDER,64,53,0.828125,0.25481247901916504,plotted,source-reported runtime; not prefix-scaled,53,86400,included
+unit,0.10,foodweb-baydry,FINDER,128,116,0.90625,4.459460020065308,plotted,source-reported runtime; not prefix-scaled,116,86400,included
+unit,0.10,foodweb-baywet,FINDER,128,116,0.90625,4.394801378250122,plotted,source-reported runtime; not prefix-scaled,116,86400,included
+unit,0.10,maayan-foodweb,FINDER,183,130,0.7103825136612022,1.0047202110290527,plotted,source-reported runtime; not prefix-scaled,130,86400,included
+unit,0.10,econ-wm1,FINDER,260,202,0.7769230769230769,0.7555098533630371,plotted,source-reported runtime; not prefix-scaled,202,86400,included
+unit,0.10,dimacs10-celegansneural,FINDER,297,268,0.9023569023569024,5.525807857513428,plotted,source-reported runtime; not prefix-scaled,268,86400,included
+unit,0.10,corruption,FINDER,309,247,0.7993527508090615,5.582651853561401,plotted,source-reported runtime; not prefix-scaled,247,86400,included
+unit,0.10,inf-USAir97,FINDER,332,190,0.572289156626506,2.180612802505493,plotted,source-reported runtime; not prefix-scaled,190,86400,included
+unit,0.10,london_transport_multiplex_aggr,FINDER,369,32,0.08672086720867209,0.5682704448699951,plotted,source-reported runtime; not prefix-scaled,32,86400,included
+unit,0.10,arenas-meta,FINDER,453,374,0.82560706401766,2.8896889686584473,plotted,source-reported runtime; not prefix-scaled,374,86400,included
+unit,0.10,moreno_crime_projected,FINDER,754,68,0.09018567639257294,0.7643513679504395,plotted,source-reported runtime; not prefix-scaled,68,86400,included
+unit,0.10,librec-filmtrust-trust,FINDER,874,18,0.020594965675057208,2.5053086280822754,plotted,source-reported runtime; not prefix-scaled,18,86400,included
+unit,0.10,power-eris1176,FINDER,1176,275,0.233843537414966,1.224400520324707,plotted,source-reported runtime; not prefix-scaled,275,86400,included
+unit,0.10,dimacs10-polblogs,FINDER,1224,912,0.7450980392156863,6.98190450668335,plotted,source-reported runtime; not prefix-scaled,912,86400,included
+unit,0.10,eu-powergrid,FINDER,1467,54,0.03680981595092025,3.881606340408325,plotted,source-reported runtime; not prefix-scaled,54,86400,included
+unit,0.10,opsahl-ucsocial,FINDER,1899,1234,0.6498156924697209,0.9845201969146729,plotted,source-reported runtime; not prefix-scaled,1234,86400,included
+unit,0.10,maayan-figeys,FINDER,2239,5,0.0022331397945511387,0.44573426246643066,plotted,source-reported runtime; not prefix-scaled,5,86400,included
+unit,0.10,petster-hamster,FINDER,2426,1393,0.5741962077493817,2.3763790130615234,plotted,source-reported runtime; not prefix-scaled,1393,86400,included
+unit,0.10,web-EPA,FINDER,4271,143,0.03348162022945446,0.6401066780090332,plotted,source-reported runtime; not prefix-scaled,143,86400,included
+unit,0.10,subelj_jung-j_jung-j,FINDER,6120,327,0.053431372549019605,2.088167905807495,plotted,source-reported runtime; not prefix-scaled,327,86400,included
+unit,0.10,dblp-cite,FINDER,12591,6555,0.5206099594948773,10.110990285873413,plotted,source-reported runtime; not prefix-scaled,6555,86400,included
+unit,0.10,linux,FINDER,30837,3964,0.1285468755066965,21.32330846786499,plotted,source-reported runtime; not prefix-scaled,3964,86400,included
+unit,0.10,wordnet-words,FINDER,146005,35470,0.24293688572309166,145.33207654953003,plotted,source-reported runtime; not prefix-scaled,35470,86400,included
+unit,0.10,loc-gowalla,FINDER,196591,117174,0.5960293197552279,238.00519323349,plotted,source-reported runtime; not prefix-scaled,117174,86400,included
+degree_original_normalized,0.05,arenas-meta,FINDER,453,380,0.8388520971302428,0.2698986083269119,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",380,86400,included
+degree_original_normalized,0.05,corruption,FINDER,309,240,0.7766990291262136,0.23111702874302864,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",240,86400,included
+degree_original_normalized,0.05,dblp-cite,FINDER,12591,7655,0.6079739496465729,9.946079730987549,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",7655,86400,included
+degree_original_normalized,0.05,dimacs10-celegansneural,FINDER,297,243,0.8181818181818182,0.20046057552099228,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",243,86400,included
+degree_original_normalized,0.05,dimacs10-polblogs,FINDER,1224,715,0.5841503267973857,1.399296510964632,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",715,86400,included
+degree_original_normalized,0.05,econ-wm1,FINDER,260,161,0.6192307692307693,0.47500449791550636,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",161,86400,included
+degree_original_normalized,0.05,eu-powergrid,FINDER,1467,961,0.6550783912747103,0.24173924326896667,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",961,86400,included
+degree_original_normalized,0.05,foodweb-baydry,FINDER,128,112,0.875,0.21321899816393852,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",112,86400,included
+degree_original_normalized,0.05,foodweb-baywet,FINDER,128,112,0.875,0.1357225440442562,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",112,86400,included
+degree_original_normalized,0.05,inf-USAir97,FINDER,332,213,0.641566265060241,0.2656208872795105,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",213,86400,included
+degree_original_normalized,0.05,librec-filmtrust-trust,FINDER,874,540,0.6178489702517163,0.20499935001134872,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",540,86400,included
+degree_original_normalized,0.05,linux,FINDER,30837,22062,0.7154392450627493,22.720280829817057,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",22062,86400,included
+degree_original_normalized,0.05,loc-gowalla,FINDER,196591,126209,0.6419876800056971,178.30447644367814,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",126209,86400,included
+degree_original_normalized,0.05,london_transport_multiplex_aggr,FINDER,369,325,0.8807588075880759,0.22528928145766258,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",325,86400,included
+degree_original_normalized,0.05,maayan-figeys,FINDER,2239,1591,0.7105850826261724,1.6911310479044914,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",1591,86400,included
+degree_original_normalized,0.05,maayan-foodweb,FINDER,183,133,0.726775956284153,0.29657504707574844,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",133,86400,included
+degree_original_normalized,0.05,moreno_crime_projected,FINDER,754,597,0.7917771883289124,0.2576465457677841,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",597,86400,included
+degree_original_normalized,0.05,moreno_train_train,FINDER,64,48,0.75,0.10078936070203781,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",48,86400,included
+degree_original_normalized,0.05,opsahl-ucsocial,FINDER,1899,1118,0.5887309110057926,1.6945517249405384,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",1118,86400,included
+degree_original_normalized,0.05,petster-hamster,FINDER,2426,1489,0.613767518549052,1.5270736888051033,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",1489,86400,included
+degree_original_normalized,0.05,power-eris1176,FINDER,1176,650,0.5527210884353742,1.057642962783575,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",650,86400,included
+degree_original_normalized,0.05,subelj_jung-j_jung-j,FINDER,6120,4716,0.7705882352941177,6.4784560687839985,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",4716,86400,included
+degree_original_normalized,0.05,web-EPA,FINDER,4271,3369,0.788808241629595,1.5871060565114021,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",3369,86400,included
+degree_original_normalized,0.05,wordnet-words,FINDER,146005,110711,0.758268552446834,92.62934910878539,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",110711,86400,included
+degree_original_normalized,0.10,arenas-meta,FINDER,453,325,0.717439293598234,0.40886693447828293,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",325,86400,included
+degree_original_normalized,0.10,corruption,FINDER,309,203,0.656957928802589,0.2941063120961189,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",203,86400,included
+degree_original_normalized,0.10,dblp-cite,FINDER,12591,5509,0.4375347470415376,12.47129312157631,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",5509,86400,included
+degree_original_normalized,0.10,dimacs10-celegansneural,FINDER,297,218,0.734006734006734,0.27192993089556694,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",218,86400,included
+degree_original_normalized,0.10,dimacs10-polblogs,FINDER,1224,570,0.46568627450980393,1.6893608681857586,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",570,86400,included
+degree_original_normalized,0.10,econ-wm1,FINDER,260,106,0.4076923076923077,0.41576574742794037,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",106,86400,included
+degree_original_normalized,0.10,eu-powergrid,FINDER,1467,826,0.5630538513974097,0.49010202288627625,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",826,86400,included
+degree_original_normalized,0.10,foodweb-baydry,FINDER,128,100,0.78125,0.2789479047060013,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",100,86400,included
+degree_original_normalized,0.10,foodweb-baywet,FINDER,128,100,0.78125,0.16999821364879608,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",100,86400,included
+degree_original_normalized,0.10,inf-USAir97,FINDER,332,163,0.49096385542168675,0.33040663972496986,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",163,86400,included
+degree_original_normalized,0.10,librec-filmtrust-trust,FINDER,874,492,0.562929061784897,0.27052129805088043,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",492,86400,included
+degree_original_normalized,0.10,linux,FINDER,30837,18488,0.5995395142199306,30.989579167217016,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",18488,86400,included
+degree_original_normalized,0.10,loc-gowalla,FINDER,196591,93870,0.4774887965369727,245.12508856877685,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",93870,86400,included
+degree_original_normalized,0.10,london_transport_multiplex_aggr,FINDER,369,270,0.7317073170731707,0.22992124781012535,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",270,86400,included
+degree_original_normalized,0.10,maayan-figeys,FINDER,2239,1104,0.49307726663689144,2.487866625189781,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",1104,86400,included
+degree_original_normalized,0.10,maayan-foodweb,FINDER,183,116,0.6338797814207651,0.354437492787838,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",116,86400,included
+degree_original_normalized,0.10,moreno_crime_projected,FINDER,754,504,0.6684350132625995,0.35139555484056473,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",504,86400,included
+degree_original_normalized,0.10,moreno_train_train,FINDER,64,41,0.640625,0.10413245111703873,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",41,86400,included
+degree_original_normalized,0.10,opsahl-ucsocial,FINDER,1899,860,0.4528699315429173,2.0470556281507015,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",860,86400,included
+degree_original_normalized,0.10,petster-hamster,FINDER,2426,1201,0.49505358615004125,1.8825927898287773,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",1201,86400,included
+degree_original_normalized,0.10,power-eris1176,FINDER,1176,308,0.2619047619047619,1.2374128513038158,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",308,86400,included
+degree_original_normalized,0.10,subelj_jung-j_jung-j,FINDER,6120,3774,0.6166666666666667,10.07619958743453,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",3774,86400,included
+degree_original_normalized,0.10,web-EPA,FINDER,4271,2482,0.5811285413252166,4.857638604938984,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",2482,86400,included
+degree_original_normalized,0.10,wordnet-words,FINDER,146005,96980,0.6642238279510976,116.19555517286062,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",96980,86400,included
+random_uniform,0.05,arenas-meta,FINDER,453,409,0.9028697571743929,0.21070918440818787,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",409,86400,included
+random_uniform,0.05,corruption,FINDER,309,278,0.8996763754045307,0.14587510377168655,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",278,86400,included
+random_uniform,0.05,dblp-cite,FINDER,12591,11240,0.8927011357318719,2.8570850640535355,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",11240,86400,included
+random_uniform,0.05,dimacs10-celegansneural,FINDER,297,272,0.9158249158249159,0.14393411949276924,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",272,86400,included
+random_uniform,0.05,dimacs10-polblogs,FINDER,1224,1138,0.9297385620915033,0.5513003133237362,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",1138,86400,included
+random_uniform,0.05,econ-wm1,FINDER,260,228,0.8769230769230769,0.21966785192489624,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",228,86400,included
+random_uniform,0.05,eu-powergrid,FINDER,1467,785,0.5351056578050443,0.28725699335336685,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",785,86400,included
+random_uniform,0.05,foodweb-baydry,FINDER,128,117,0.9140625,0.21482188627123833,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",117,86400,included
+random_uniform,0.05,foodweb-baywet,FINDER,128,118,0.921875,0.11808935925364494,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",118,86400,included
+random_uniform,0.05,inf-USAir97,FINDER,332,298,0.8975903614457831,0.1467609405517578,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",298,86400,included
+random_uniform,0.05,librec-filmtrust-trust,FINDER,874,500,0.5720823798627003,0.20313503593206406,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",500,86400,included
+random_uniform,0.05,linux,FINDER,30837,28422,0.9216849888121412,6.947517886757851,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",28422,86400,included
+random_uniform,0.05,loc-gowalla,FINDER,196591,177804,0.9044361135555544,63.738620202988386,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",177804,86400,included
+random_uniform,0.05,london_transport_multiplex_aggr,FINDER,369,239,0.6476964769647696,0.26181088015437126,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",239,86400,included
+random_uniform,0.05,maayan-figeys,FINDER,2239,1822,0.8137561411344351,0.9792848527431488,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",1822,86400,included
+random_uniform,0.05,maayan-foodweb,FINDER,183,173,0.9453551912568307,0.12200843542814255,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",173,86400,included
+random_uniform,0.05,moreno_crime_projected,FINDER,754,560,0.7427055702917772,0.21320702880620956,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",560,86400,included
+random_uniform,0.05,moreno_train_train,FINDER,64,49,0.765625,0.0951821357011795,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",49,86400,included
+random_uniform,0.05,opsahl-ucsocial,FINDER,1899,1727,0.9094260136914165,0.4591992571949959,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",1727,86400,included
+random_uniform,0.05,petster-hamster,FINDER,2426,1833,0.7555647155812036,0.5368814840912819,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",1833,86400,included
+random_uniform,0.05,power-eris1176,FINDER,1176,958,0.814625850340136,0.3298318088054657,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",958,86400,included
+random_uniform,0.05,subelj_jung-j_jung-j,FINDER,6120,5529,0.9034313725490196,1.7029292583465576,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",5529,86400,included
+random_uniform,0.05,web-EPA,FINDER,4271,3528,0.8260360571294779,1.1680675856769085,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",3528,86400,included
+random_uniform,0.05,wordnet-words,FINDER,146005,131796,0.9026814150200335,53.4857604727149,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",131796,86400,included
+random_uniform,0.10,arenas-meta,FINDER,453,384,0.847682119205298,0.26681453734636307,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",384,86400,included
+random_uniform,0.10,corruption,FINDER,309,263,0.8511326860841424,0.25942404195666313,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",263,86400,included
+random_uniform,0.10,dblp-cite,FINDER,12591,10423,0.8278135175919308,4.9945527501404285,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",10423,86400,included
+random_uniform,0.10,dimacs10-celegansneural,FINDER,297,258,0.8686868686868687,0.25812578946352005,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",258,86400,included
+random_uniform,0.10,dimacs10-polblogs,FINDER,1224,1087,0.8880718954248366,0.7013704366981983,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",1087,86400,included
+random_uniform,0.10,econ-wm1,FINDER,260,198,0.7615384615384615,0.2583351992070675,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",198,86400,included
+random_uniform,0.10,eu-powergrid,FINDER,1467,334,0.2276755282890252,0.6924222409725189,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",334,86400,included
+random_uniform,0.10,foodweb-baydry,FINDER,128,111,0.8671875,0.20562724024057388,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",111,86400,included
+random_uniform,0.10,foodweb-baywet,FINDER,128,108,0.84375,0.21780483797192574,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",108,86400,included
+random_uniform,0.10,inf-USAir97,FINDER,332,283,0.8524096385542169,0.23713862150907516,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",283,86400,included
+random_uniform,0.10,librec-filmtrust-trust,FINDER,874,402,0.459954233409611,0.25340237095952034,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",402,86400,included
+random_uniform,0.10,linux,FINDER,30837,26604,0.8627298375328339,11.707632683217525,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",26604,86400,included
+random_uniform,0.10,loc-gowalla,FINDER,196591,165021,0.8394127910229868,96.28252665698528,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",165021,86400,included
+random_uniform,0.10,london_transport_multiplex_aggr,FINDER,369,182,0.4932249322493225,0.23148882016539574,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",182,86400,included
+random_uniform,0.10,maayan-figeys,FINDER,2239,1640,0.7324698526127735,0.7256797514855862,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",1640,86400,included
+random_uniform,0.10,maayan-foodweb,FINDER,183,165,0.9016393442622951,0.16246023774147034,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",165,86400,included
+random_uniform,0.10,moreno_crime_projected,FINDER,754,218,0.2891246684350133,0.2829834893345833,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",218,86400,included
+random_uniform,0.10,moreno_train_train,FINDER,64,47,0.734375,0.09616847708821297,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",47,86400,included
+random_uniform,0.10,opsahl-ucsocial,FINDER,1899,1649,0.8683517640863613,0.6135325543582439,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",1649,86400,included
+random_uniform,0.10,petster-hamster,FINDER,2426,1698,0.6999175597691674,0.8855238258838654,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",1698,86400,included
+random_uniform,0.10,power-eris1176,FINDER,1176,704,0.5986394557823129,0.4784846268594265,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",704,86400,included
+random_uniform,0.10,subelj_jung-j_jung-j,FINDER,6120,5149,0.8413398692810458,2.565267775207758,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",5149,86400,included
+random_uniform,0.10,web-EPA,FINDER,4271,3208,0.7511121517209085,1.5347246117889881,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",3208,86400,included
+random_uniform,0.10,wordnet-words,FINDER,146005,122417,0.8384438889079141,70.08173552900553,plotted,"external FINDER CSV dismantle_time, unchanged; audit time excluded",122417,86400,included

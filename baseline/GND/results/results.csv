@@ -1,0 +1,145 @@
+cost,budget_ratio,network,method,N,LCC,LCC_over_N,time_s,status,timing_scope,source_LCC,time_limit_s,admission_status
+unit,0.05,moreno_train_train,GND,64,57,0.890625,0.11973714828491211,plotted,source-reported runtime; not prefix-scaled,57,86400,included
+unit,0.05,foodweb-baydry,GND,128,121,0.9453125,0.1575474739074707,plotted,source-reported runtime; not prefix-scaled,121,86400,included
+unit,0.05,foodweb-baywet,GND,128,121,0.9453125,0.1669783592224121,plotted,source-reported runtime; not prefix-scaled,121,86400,included
+unit,0.05,maayan-foodweb,GND,183,144,0.7868852459016393,0.17116045951843262,plotted,source-reported runtime; not prefix-scaled,144,86400,included
+unit,0.05,econ-wm1,GND,260,223,0.8576923076923076,0.17035865783691406,plotted,source-reported runtime; not prefix-scaled,223,86400,included
+unit,0.05,dimacs10-celegansneural,GND,297,267,0.898989898989899,0.1605377197265625,plotted,source-reported runtime; not prefix-scaled,267,86400,included
+unit,0.05,corruption,GND,309,91,0.29449838187702265,0.20270943641662598,plotted,source-reported runtime; not prefix-scaled,91,86400,included
+unit,0.05,inf-USAir97,GND,332,214,0.6445783132530121,0.19049286842346191,plotted,source-reported runtime; not prefix-scaled,214,86400,included
+unit,0.05,london_transport_multiplex_aggr,GND,369,78,0.21138211382113822,0.13210678100585938,plotted,source-reported runtime; not prefix-scaled,78,86400,included
+unit,0.05,arenas-meta,GND,453,361,0.7969094922737306,0.2105262279510498,plotted,source-reported runtime; not prefix-scaled,361,86400,included
+unit,0.05,moreno_crime_projected,GND,754,41,0.054376657824933686,0.1795814037322998,plotted,source-reported runtime; not prefix-scaled,41,86400,included
+unit,0.05,librec-filmtrust-trust,GND,874,246,0.2814645308924485,0.15732884407043457,plotted,source-reported runtime; not prefix-scaled,246,86400,included
+unit,0.05,power-eris1176,GND,1176,275,0.233843537414966,50.08606481552124,plotted,source-reported runtime; not prefix-scaled,275,86400,included
+unit,0.05,dimacs10-polblogs,GND,1224,1037,0.8472222222222222,0.6600074768066406,plotted,source-reported runtime; not prefix-scaled,1037,86400,included
+unit,0.05,eu-powergrid,GND,1467,35,0.023858214042263123,0.22855901718139648,plotted,source-reported runtime; not prefix-scaled,35,86400,included
+unit,0.05,opsahl-ucsocial,GND,1899,1470,0.7740916271721959,0.684960126876831,plotted,source-reported runtime; not prefix-scaled,1470,86400,included
+unit,0.05,maayan-figeys,GND,2239,624,0.2786958463599821,0.2950918674468994,plotted,source-reported runtime; not prefix-scaled,624,86400,included
+unit,0.05,petster-hamster,GND,2426,1597,0.658285243198681,1.4855258464813232,plotted,source-reported runtime; not prefix-scaled,1597,86400,included
+unit,0.05,web-EPA,GND,4271,2481,0.5808944041208148,0.7054738998413086,plotted,source-reported runtime; not prefix-scaled,2481,86400,included
+unit,0.05,subelj_jung-j_jung-j,GND,6120,2493,0.4073529411764706,10.274829626083374,plotted,source-reported runtime; not prefix-scaled,2493,86400,included
+unit,0.05,dblp-cite,GND,12591,9106,0.7232149948375824,14.299764633178711,plotted,source-reported runtime; not prefix-scaled,9106,86400,included
+unit,0.05,linux,GND,30837,15225,0.4937250705321529,604.3299887180328,plotted,source-reported runtime; not prefix-scaled,15225,86400,included
+unit,0.05,wordnet-words,GND,146005,,,,missing_solution,,,86400,missing_solution
+unit,0.05,loc-gowalla,GND,196591,155431,0.7906313106907233,7554.834200620651,plotted,source-reported runtime; not prefix-scaled,155431,86400,included
+unit,0.10,moreno_train_train,GND,64,37,0.578125,0.12897849082946777,plotted,source-reported runtime; not prefix-scaled,37,86400,included
+unit,0.10,foodweb-baydry,GND,128,114,0.890625,0.1633896827697754,plotted,source-reported runtime; not prefix-scaled,114,86400,included
+unit,0.10,foodweb-baywet,GND,128,114,0.890625,0.1538693904876709,plotted,source-reported runtime; not prefix-scaled,114,86400,included
+unit,0.10,maayan-foodweb,GND,183,129,0.7049180327868853,0.19219470024108887,plotted,source-reported runtime; not prefix-scaled,129,86400,included
+unit,0.10,econ-wm1,GND,260,210,0.8076923076923077,0.180192232131958,plotted,source-reported runtime; not prefix-scaled,210,86400,included
+unit,0.10,dimacs10-celegansneural,GND,297,250,0.8417508417508418,0.16533875465393066,plotted,source-reported runtime; not prefix-scaled,250,86400,included
+unit,0.10,corruption,GND,309,30,0.0970873786407767,0.18454456329345703,plotted,source-reported runtime; not prefix-scaled,30,86400,included
+unit,0.10,inf-USAir97,GND,332,158,0.4759036144578313,0.1658034324645996,plotted,source-reported runtime; not prefix-scaled,158,86400,included
+unit,0.10,london_transport_multiplex_aggr,GND,369,15,0.04065040650406504,0.1498708724975586,plotted,source-reported runtime; not prefix-scaled,15,86400,included
+unit,0.10,arenas-meta,GND,453,287,0.6335540838852097,0.16604399681091309,plotted,source-reported runtime; not prefix-scaled,287,86400,included
+unit,0.10,moreno_crime_projected,GND,754,12,0.015915119363395226,0.18862390518188477,plotted,source-reported runtime; not prefix-scaled,12,86400,included
+unit,0.10,librec-filmtrust-trust,GND,874,15,0.017162471395881007,0.1558067798614502,plotted,source-reported runtime; not prefix-scaled,15,86400,included
+unit,0.10,power-eris1176,GND,1176,62,0.05272108843537415,49.94883751869202,plotted,source-reported runtime; not prefix-scaled,62,86400,included
+unit,0.10,dimacs10-polblogs,GND,1224,879,0.7181372549019608,0.7873256206512451,plotted,source-reported runtime; not prefix-scaled,879,86400,included
+unit,0.10,eu-powergrid,GND,1467,14,0.00954328561690525,0.2523167133331299,plotted,source-reported runtime; not prefix-scaled,14,86400,included
+unit,0.10,opsahl-ucsocial,GND,1899,1263,0.665086887835703,0.8324840068817139,plotted,source-reported runtime; not prefix-scaled,1263,86400,included
+unit,0.10,maayan-figeys,GND,2239,6,0.0026797677534613666,0.32418036460876465,plotted,source-reported runtime; not prefix-scaled,6,86400,included
+unit,0.10,petster-hamster,GND,2426,1279,0.5272052761747733,1.5669121742248535,plotted,source-reported runtime; not prefix-scaled,1279,86400,included
+unit,0.10,web-EPA,GND,4271,311,0.07281667056895341,0.8291854858398438,plotted,source-reported runtime; not prefix-scaled,311,86400,included
+unit,0.10,subelj_jung-j_jung-j,GND,6120,68,0.011111111111111112,10.557295560836792,plotted,source-reported runtime; not prefix-scaled,68,86400,included
+unit,0.10,dblp-cite,GND,12591,6583,0.5228337701532841,14.556805610656738,plotted,source-reported runtime; not prefix-scaled,6583,86400,included
+unit,0.10,linux,GND,30837,36,0.0011674287382041054,607.7260892391205,plotted,source-reported runtime; not prefix-scaled,36,86400,included
+unit,0.10,wordnet-words,GND,146005,,,,missing_solution,,,86400,missing_solution
+unit,0.10,loc-gowalla,GND,196591,121518,0.6181259569359737,7777.201253890991,plotted,source-reported runtime; not prefix-scaled,121518,86400,included
+degree_original_normalized,0.05,arenas-meta,GND,453,388,0.8565121412803532,0.1056273952126503,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,388,86400,included
+degree_original_normalized,0.05,corruption,GND,309,243,0.7864077669902912,0.10415786504745483,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,243,86400,included
+degree_original_normalized,0.05,dblp-cite,GND,12591,8885,0.7056627749980144,44.3954261392355,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,8885,86400,included
+degree_original_normalized,0.05,dimacs10-celegansneural,GND,297,253,0.8518518518518519,0.10448689013719559,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,253,86400,included
+degree_original_normalized,0.05,dimacs10-polblogs,GND,1224,884,0.7222222222222222,0.7086381167173386,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,884,86400,included
+degree_original_normalized,0.05,econ-wm1,GND,260,179,0.6884615384615385,0.1112043708562851,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,179,86400,included
+degree_original_normalized,0.05,eu-powergrid,GND,1467,764,0.5207907293796864,0.2682713344693184,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,764,86400,included
+degree_original_normalized,0.05,foodweb-baydry,GND,128,113,0.8828125,0.06694097816944122,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,113,86400,included
+degree_original_normalized,0.05,foodweb-baywet,GND,128,113,0.8828125,0.06685850769281387,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,113,86400,included
+degree_original_normalized,0.05,inf-USAir97,GND,332,241,0.7259036144578314,0.07199590653181076,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,241,86400,included
+degree_original_normalized,0.05,librec-filmtrust-trust,GND,874,483,0.5526315789473685,0.12299563735723495,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,483,86400,included
+degree_original_normalized,0.05,linux,GND,30837,23524,0.7628498232642604,389.378692060709,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,23524,86400,included
+degree_original_normalized,0.05,loc-gowalla,GND,196591,140612,0.7152514611553937,26412.496885567904,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,140612,86400,included
+degree_original_normalized,0.05,london_transport_multiplex_aggr,GND,369,281,0.7615176151761518,0.018692702054977417,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,281,86400,included
+degree_original_normalized,0.05,maayan-figeys,GND,2239,1674,0.7476552032157213,0.6136482357978821,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,1674,86400,included
+degree_original_normalized,0.05,maayan-foodweb,GND,183,145,0.7923497267759563,0.17413053661584854,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,145,86400,included
+degree_original_normalized,0.05,moreno_crime_projected,GND,754,636,0.843501326259947,0.3051762655377388,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,636,86400,included
+degree_original_normalized,0.05,moreno_train_train,GND,64,58,0.90625,0.03498701751232147,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,58,86400,included
+degree_original_normalized,0.05,opsahl-ucsocial,GND,1899,1401,0.7377567140600316,1.1374078914523125,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,1401,86400,included
+degree_original_normalized,0.05,petster-hamster,GND,2426,1558,0.642209398186315,1.0699404627084732,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,1558,86400,included
+degree_original_normalized,0.05,power-eris1176,GND,1176,541,0.46003401360544216,0.5055426731705666,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,541,86400,included
+degree_original_normalized,0.05,subelj_jung-j_jung-j,GND,6120,4901,0.8008169934640523,8.850361689925194,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,4901,86400,included
+degree_original_normalized,0.05,web-EPA,GND,4271,3363,0.7874034184031843,2.476380355656147,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,3363,86400,included
+degree_original_normalized,0.05,wordnet-words,GND,146005,117251,0.8030615389883908,8728.60410283506,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,117251,86400,included
+degree_original_normalized,0.10,arenas-meta,GND,453,345,0.7615894039735099,0.11593867093324661,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,345,86400,included
+degree_original_normalized,0.10,corruption,GND,309,197,0.6375404530744336,0.06936546415090561,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,197,86400,included
+degree_original_normalized,0.10,dblp-cite,GND,12591,7588,0.6026526884282424,44.60771820694208,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,7588,86400,included
+degree_original_normalized,0.10,dimacs10-celegansneural,GND,297,229,0.7710437710437711,0.10397433489561081,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,229,86400,included
+degree_original_normalized,0.10,dimacs10-polblogs,GND,1224,785,0.6413398692810458,0.8376791402697563,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,785,86400,included
+degree_original_normalized,0.10,econ-wm1,GND,260,159,0.6115384615384616,0.12079130113124847,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,159,86400,included
+degree_original_normalized,0.10,eu-powergrid,GND,1467,199,0.1356509884117246,0.16762110590934753,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,199,86400,included
+degree_original_normalized,0.10,foodweb-baydry,GND,128,104,0.8125,0.11354397237300873,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,104,86400,included
+degree_original_normalized,0.10,foodweb-baywet,GND,128,103,0.8046875,0.06720580905675888,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,103,86400,included
+degree_original_normalized,0.10,inf-USAir97,GND,332,212,0.6385542168674698,0.03592168539762497,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,212,86400,included
+degree_original_normalized,0.10,librec-filmtrust-trust,GND,874,413,0.47254004576659037,0.10529907047748566,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,413,86400,included
+degree_original_normalized,0.10,linux,GND,30837,20106,0.6520089502869929,376.8320254459977,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,20106,86400,included
+degree_original_normalized,0.10,loc-gowalla,GND,196591,116916,0.5947169504199074,26550.84438865632,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,116916,86400,included
+degree_original_normalized,0.10,london_transport_multiplex_aggr,GND,369,96,0.2601626016260163,0.1042080819606781,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,96,86400,included
+degree_original_normalized,0.10,maayan-figeys,GND,2239,1418,0.633318445734703,0.56922747194767,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,1418,86400,included
+degree_original_normalized,0.10,maayan-foodweb,GND,183,129,0.7049180327868853,0.11546171456575394,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,129,86400,included
+degree_original_normalized,0.10,moreno_crime_projected,GND,754,282,0.3740053050397878,0.34091026335954666,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,282,86400,included
+degree_original_normalized,0.10,moreno_train_train,GND,64,51,0.796875,0.037497177720069885,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,51,86400,included
+degree_original_normalized,0.10,opsahl-ucsocial,GND,1899,1261,0.6640337019483938,1.2704827710986137,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,1261,86400,included
+degree_original_normalized,0.10,petster-hamster,GND,2426,1368,0.5638911788953009,1.1073183715343475,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,1368,86400,included
+degree_original_normalized,0.10,power-eris1176,GND,1176,119,0.10119047619047619,0.5046198442578316,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,119,86400,included
+degree_original_normalized,0.10,subelj_jung-j_jung-j,GND,6120,4154,0.6787581699346406,9.087266653776169,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,4154,86400,included
+degree_original_normalized,0.10,web-EPA,GND,4271,2907,0.6806368531959729,2.4747787415981293,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,2907,86400,included
+degree_original_normalized,0.10,wordnet-words,GND,146005,102488,0.7019485634053628,8562.793336220086,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,102488,86400,included
+random_uniform,0.05,arenas-meta,GND,453,355,0.7836644591611479,0.10495595633983612,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,355,86400,included
+random_uniform,0.05,corruption,GND,309,201,0.6504854368932039,0.11283227801322937,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,201,86400,included
+random_uniform,0.05,dblp-cite,GND,12591,8416,0.6684139464697005,15.596328973770142,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,8416,86400,included
+random_uniform,0.05,dimacs10-celegansneural,GND,297,240,0.8080808080808081,0.10800185799598694,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,240,86400,included
+random_uniform,0.05,dimacs10-polblogs,GND,1224,979,0.7998366013071896,0.369033083319664,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,979,86400,included
+random_uniform,0.05,econ-wm1,GND,260,210,0.8076923076923077,0.10956481844186783,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,210,86400,included
+random_uniform,0.05,eu-powergrid,GND,1467,41,0.02794819359236537,0.06731714308261871,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,41,86400,included
+random_uniform,0.05,foodweb-baydry,GND,128,111,0.8671875,0.07308907061815262,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,111,86400,included
+random_uniform,0.05,foodweb-baywet,GND,128,110,0.859375,0.10433825105428696,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,110,86400,included
+random_uniform,0.05,inf-USAir97,GND,332,199,0.5993975903614458,0.10466688871383667,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,199,86400,included
+random_uniform,0.05,librec-filmtrust-trust,GND,874,294,0.33638443935926776,0.06754259765148163,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,294,86400,included
+random_uniform,0.05,linux,GND,30837,24622,0.7984563997794857,173.56681794673204,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,24622,86400,included
+random_uniform,0.05,loc-gowalla,GND,196591,140567,0.7150225595271401,13151.27614312619,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,140567,86400,included
+random_uniform,0.05,london_transport_multiplex_aggr,GND,369,37,0.1002710027100271,0.09942567348480225,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,37,86400,included
+random_uniform,0.05,maayan-figeys,GND,2239,1128,0.503796337650737,0.16826291382312775,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,1128,86400,included
+random_uniform,0.05,maayan-foodweb,GND,183,165,0.9016393442622951,0.13584347814321518,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,165,86400,included
+random_uniform,0.05,moreno_crime_projected,GND,754,55,0.07294429708222812,0.16815560311079025,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,55,86400,included
+random_uniform,0.05,moreno_train_train,GND,64,52,0.8125,0.021394893527030945,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,52,86400,included
+random_uniform,0.05,opsahl-ucsocial,GND,1899,1482,0.7804107424960506,0.5215525254607201,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,1482,86400,included
+random_uniform,0.05,petster-hamster,GND,2426,1571,0.6475680131904369,0.5699377879500389,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,1571,86400,included
+random_uniform,0.05,power-eris1176,GND,1176,579,0.4923469387755102,0.3378221169114113,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,579,86400,included
+random_uniform,0.05,subelj_jung-j_jung-j,GND,6120,5170,0.8447712418300654,3.4125812873244286,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,5170,86400,included
+random_uniform,0.05,web-EPA,GND,4271,2576,0.6031374385389838,0.669831171631813,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,2576,86400,included
+random_uniform,0.05,wordnet-words,GND,146005,109034,0.7467826444299853,4325.7697698399425,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,109034,86400,included
+random_uniform,0.10,arenas-meta,GND,453,292,0.6445916114790287,0.10428609699010849,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,292,86400,included
+random_uniform,0.10,corruption,GND,309,43,0.13915857605177995,0.0667022317647934,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,43,86400,included
+random_uniform,0.10,dblp-cite,GND,12591,6379,0.506631721070606,15.362363770604134,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,6379,86400,included
+random_uniform,0.10,dimacs10-celegansneural,GND,297,222,0.7474747474747475,0.11631165444850922,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,222,86400,included
+random_uniform,0.10,dimacs10-polblogs,GND,1224,861,0.7034313725490197,0.41011878103017807,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,861,86400,included
+random_uniform,0.10,econ-wm1,GND,260,170,0.6538461538461539,0.1253630369901657,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,170,86400,included
+random_uniform,0.10,eu-powergrid,GND,1467,41,0.02794819359236537,0.06858688592910767,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,41,86400,included
+random_uniform,0.10,foodweb-baydry,GND,128,106,0.828125,0.06803824752569199,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,106,86400,included
+random_uniform,0.10,foodweb-baywet,GND,128,105,0.8203125,0.10980979353189468,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,105,86400,included
+random_uniform,0.10,inf-USAir97,GND,332,177,0.5331325301204819,0.06913653761148453,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,177,86400,included
+random_uniform,0.10,librec-filmtrust-trust,GND,874,16,0.018306636155606407,0.08223214745521545,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,16,86400,included
+random_uniform,0.10,linux,GND,30837,21900,0.7101858157408308,175.95673416554928,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,21900,86400,included
+random_uniform,0.10,loc-gowalla,GND,196591,114963,0.5847826197537018,12781.269096009433,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,114963,86400,included
+random_uniform,0.10,london_transport_multiplex_aggr,GND,369,10,0.02710027100271003,0.07142236083745956,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,10,86400,included
+random_uniform,0.10,maayan-figeys,GND,2239,5,0.0022331397945511387,0.20401588082313538,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,5,86400,included
+random_uniform,0.10,maayan-foodweb,GND,183,154,0.8415300546448088,0.13312923163175583,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,154,86400,included
+random_uniform,0.10,moreno_crime_projected,GND,754,13,0.017241379310344827,0.1038096621632576,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,13,86400,included
+random_uniform,0.10,moreno_train_train,GND,64,37,0.578125,0.0382457971572876,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,37,86400,included
+random_uniform,0.10,opsahl-ucsocial,GND,1899,1263,0.665086887835703,0.506746269762516,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,1263,86400,included
+random_uniform,0.10,petster-hamster,GND,2426,1305,0.5379225061830173,0.5706801563501358,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,1305,86400,included
+random_uniform,0.10,power-eris1176,GND,1176,60,0.05102040816326531,0.3357430025935173,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,60,86400,included
+random_uniform,0.10,subelj_jung-j_jung-j,GND,6120,3083,0.5037581699346405,3.7743577361106873,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,3083,86400,included
+random_uniform,0.10,web-EPA,GND,4271,75,0.017560290330133458,0.7065088078379631,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,75,86400,included
+random_uniform,0.10,wordnet-words,GND,146005,87883,0.6019177425430636,4042.390856616199,plotted,measured native GND generation stage only; reinsertion and offline audit excluded,87883,86400,included

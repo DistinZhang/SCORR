@@ -1,0 +1,23 @@
+# Local manuscript and submission materials
+/els-cas-templates/
+/els-cas-templates*.zip
+/build/
+
+# Fresh executions, not the adopted multiseed results
+**/results/reruns/
+/reruns/
+*.log
+*.tmp
+*.so
+*.o
+
+# Local environments and editor state
+__pycache__/
+*.py[cod]
+.venv
+.env
+.env.*
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store

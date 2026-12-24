@@ -1,0 +1,80 @@
+{
+  "seconds": 600.0,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "sensitivity_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "comparison": 1440,
+  "ablation": 3600,
+  "sensitivity_configs": {
+    "b0.5_g1_a30": [
+      0.5,
+      1,
+      0.3
+    ],
+    "b2_g1_a30": [
+      2,
+      1,
+      0.3
+    ],
+    "b4_g1_a30": [
+      4,
+      1,
+      0.3
+    ],
+    "b1_g0.5_a30": [
+      1,
+      0.5,
+      0.3
+    ],
+    "b1_g2_a30": [
+      1,
+      2,
+      0.3
+    ],
+    "b1_g4_a30": [
+      1,
+      4,
+      0.3
+    ],
+    "b1_g1_a10": [
+      1,
+      1,
+      0.1
+    ],
+    "b1_g1_a20": [
+      1,
+      1,
+      0.2
+    ],
+    "b1_g1_a40": [
+      1,
+      1,
+      0.4
+    ],
+    "b1_g1_a50": [
+      1,
+      1,
+      0.5
+    ]
+  },
+  "cases": "556590637e8e02ec1bc8e616e8bb190499948deaafba944b103ac71d4e7f3a09",
+  "at_ils": {
+    "search.py": "6f4eed17cc77b007d0557502f78f56b7572b4f5ecc3230c35f131b3577b7354d",
+    "timing.py": "0700df1bb0e26267b31c1989c473e32001a52a7bb3c2e753d45f86409dcaac49",
+    "benchmark/adapter.cpp": "da8d0265225281dbd55893b001e60197f4eb69a99fdafc11d6830e4cff99151f",
+    "benchmark/common_bridge.h": "a09cc62ce96e4fde80691b03f0182c84daa3cc569417a372a7d44fe19904a0df",
+    "benchmark/controller.h": "d241d191ca65cdb84b8c4335b60fa5f66fe166446ccdebc0c2acbfe21611279f"
+  },
+  "algorithm": "aea32c9f96ad744b456d08e031194dee6342ee3cbf9e76dbbfcf8c312404c8df"
+}

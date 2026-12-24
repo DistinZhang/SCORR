@@ -1,0 +1,49 @@
+cost,budget_ratio,network,method,N,LCC,LCC_over_N,time_s,status,timing_scope,source_LCC,time_limit_s,admission_status
+unit,0.05,moreno_train_train,BCR,64,59,0.921875,0.19616985321044922,plotted,source-reported runtime; not prefix-scaled,59,86400,included
+unit,0.05,foodweb-baydry,BCR,128,122,0.953125,9.981153726577759,plotted,source-reported runtime; not prefix-scaled,122,86400,included
+unit,0.05,foodweb-baywet,BCR,128,122,0.953125,9.703983068466187,plotted,source-reported runtime; not prefix-scaled,122,86400,included
+unit,0.05,maayan-foodweb,BCR,183,149,0.8142076502732241,13.062541007995605,plotted,source-reported runtime; not prefix-scaled,149,86400,included
+unit,0.05,econ-wm1,BCR,260,206,0.7923076923076923,10.32781457901001,plotted,source-reported runtime; not prefix-scaled,206,86400,included
+unit,0.05,dimacs10-celegansneural,BCR,297,267,0.898989898989899,33.89705801010132,plotted,source-reported runtime; not prefix-scaled,267,86400,included
+unit,0.05,corruption,BCR,309,112,0.36245954692556637,19.696681022644043,plotted,source-reported runtime; not prefix-scaled,112,86400,included
+unit,0.05,inf-USAir97,BCR,332,192,0.5783132530120482,19.607666969299316,plotted,source-reported runtime; not prefix-scaled,192,86400,included
+unit,0.05,london_transport_multiplex_aggr,BCR,369,42,0.11382113821138211,11.544088363647461,plotted,source-reported runtime; not prefix-scaled,42,86400,included
+unit,0.05,arenas-meta,BCR,453,341,0.7527593818984547,38.307953119277954,plotted,source-reported runtime; not prefix-scaled,341,86400,included
+unit,0.05,moreno_crime_projected,BCR,754,26,0.034482758620689655,59.104997873306274,plotted,source-reported runtime; not prefix-scaled,26,86400,included
+unit,0.05,librec-filmtrust-trust,BCR,874,50,0.057208237986270026,65.59333992004395,plotted,source-reported runtime; not prefix-scaled,50,86400,included
+unit,0.05,power-eris1176,BCR,1176,122,0.10374149659863946,195.4070942401886,plotted,source-reported runtime; not prefix-scaled,122,86400,included
+unit,0.05,dimacs10-polblogs,BCR,1224,1046,0.8545751633986928,812.7289731502533,plotted,source-reported runtime; not prefix-scaled,1046,86400,included
+unit,0.05,eu-powergrid,BCR,1467,30,0.02044989775051125,135.85329866409302,plotted,source-reported runtime; not prefix-scaled,30,86400,included
+unit,0.05,opsahl-ucsocial,BCR,1899,1479,0.7788309636650869,1868.119782924652,plotted,source-reported runtime; not prefix-scaled,1479,86400,included
+unit,0.05,maayan-figeys,BCR,2239,525,0.2344796784278696,577.1502950191498,plotted,source-reported runtime; not prefix-scaled,525,86400,included
+unit,0.05,petster-hamster,BCR,2426,1623,0.669002473206925,2830.7979040145874,plotted,source-reported runtime; not prefix-scaled,1623,86400,included
+unit,0.05,web-EPA,BCR,4271,1658,0.3881994848981503,4394.568572759628,plotted,source-reported runtime; not prefix-scaled,1658,86400,included
+unit,0.05,subelj_jung-j_jung-j,BCR,6120,199,0.03251633986928105,25232.91479730606,plotted,source-reported runtime; not prefix-scaled,199,86400,included
+unit,0.05,dblp-cite,BCR,12591,,,483694.7523300648,excluded_time_limit,source-reported runtime; not prefix-scaled,9943,86400,excluded_time_limit
+unit,0.05,linux,BCR,30837,,,,missing_solution,,,86400,missing_solution
+unit,0.05,wordnet-words,BCR,146005,,,,missing_solution,,,86400,missing_solution
+unit,0.05,loc-gowalla,BCR,196591,,,,missing_solution,,,86400,missing_solution
+unit,0.10,moreno_train_train,BCR,64,45,0.703125,0.19616985321044922,plotted,source-reported runtime; not prefix-scaled,45,86400,included
+unit,0.10,foodweb-baydry,BCR,128,116,0.90625,9.981153726577759,plotted,source-reported runtime; not prefix-scaled,116,86400,included
+unit,0.10,foodweb-baywet,BCR,128,116,0.90625,9.703983068466187,plotted,source-reported runtime; not prefix-scaled,116,86400,included
+unit,0.10,maayan-foodweb,BCR,183,135,0.7377049180327869,13.062541007995605,plotted,source-reported runtime; not prefix-scaled,135,86400,included
+unit,0.10,econ-wm1,BCR,260,167,0.6423076923076924,10.32781457901001,plotted,source-reported runtime; not prefix-scaled,167,86400,included
+unit,0.10,dimacs10-celegansneural,BCR,297,250,0.8417508417508418,33.89705801010132,plotted,source-reported runtime; not prefix-scaled,250,86400,included
+unit,0.10,corruption,BCR,309,41,0.13268608414239483,19.696681022644043,plotted,source-reported runtime; not prefix-scaled,41,86400,included
+unit,0.10,inf-USAir97,BCR,332,90,0.2710843373493976,19.607666969299316,plotted,source-reported runtime; not prefix-scaled,90,86400,included
+unit,0.10,london_transport_multiplex_aggr,BCR,369,14,0.037940379403794036,11.544088363647461,plotted,source-reported runtime; not prefix-scaled,14,86400,included
+unit,0.10,arenas-meta,BCR,453,73,0.16114790286975716,38.307953119277954,plotted,source-reported runtime; not prefix-scaled,73,86400,included
+unit,0.10,moreno_crime_projected,BCR,754,13,0.017241379310344827,59.104997873306274,plotted,source-reported runtime; not prefix-scaled,13,86400,included
+unit,0.10,librec-filmtrust-trust,BCR,874,9,0.010297482837528604,65.59333992004395,plotted,source-reported runtime; not prefix-scaled,9,86400,included
+unit,0.10,power-eris1176,BCR,1176,66,0.05612244897959184,195.4070942401886,plotted,source-reported runtime; not prefix-scaled,66,86400,included
+unit,0.10,dimacs10-polblogs,BCR,1224,920,0.7516339869281046,812.7289731502533,plotted,source-reported runtime; not prefix-scaled,920,86400,included
+unit,0.10,eu-powergrid,BCR,1467,11,0.007498295841854124,135.85329866409302,plotted,source-reported runtime; not prefix-scaled,11,86400,included
+unit,0.10,opsahl-ucsocial,BCR,1899,1267,0.6671932596103213,1868.119782924652,plotted,source-reported runtime; not prefix-scaled,1267,86400,included
+unit,0.10,maayan-figeys,BCR,2239,4,0.001786511835640911,577.1502950191498,plotted,source-reported runtime; not prefix-scaled,4,86400,included
+unit,0.10,petster-hamster,BCR,2426,952,0.39241549876339654,2830.7979040145874,plotted,source-reported runtime; not prefix-scaled,952,86400,included
+unit,0.10,web-EPA,BCR,4271,13,0.0030437836572231327,4394.568572759628,plotted,source-reported runtime; not prefix-scaled,13,86400,included
+unit,0.10,subelj_jung-j_jung-j,BCR,6120,23,0.003758169934640523,25232.91479730606,plotted,source-reported runtime; not prefix-scaled,23,86400,included
+unit,0.10,dblp-cite,BCR,12591,,,483694.7523300648,excluded_time_limit,source-reported runtime; not prefix-scaled,5987,86400,excluded_time_limit
+unit,0.10,linux,BCR,30837,,,,missing_solution,,,86400,missing_solution
+unit,0.10,wordnet-words,BCR,146005,,,,missing_solution,,,86400,missing_solution
+unit,0.10,loc-gowalla,BCR,196591,,,,missing_solution,,,86400,missing_solution

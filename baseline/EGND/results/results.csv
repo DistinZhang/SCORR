@@ -1,0 +1,145 @@
+cost,budget_ratio,network,method,N,LCC,LCC_over_N,time_s,status,timing_scope,source_LCC,time_limit_s,admission_status
+unit,0.05,moreno_train_train,EGND,64,57,0.890625,2.719702959060669,plotted,source-reported runtime; not prefix-scaled,57,86400,included
+unit,0.05,foodweb-baydry,EGND,128,121,0.9453125,18.768159866333008,plotted,source-reported runtime; not prefix-scaled,121,86400,included
+unit,0.05,foodweb-baywet,EGND,128,121,0.9453125,18.100607872009277,plotted,source-reported runtime; not prefix-scaled,121,86400,included
+unit,0.05,maayan-foodweb,EGND,183,174,0.9508196721311475,30.008720874786377,plotted,source-reported runtime; not prefix-scaled,174,86400,included
+unit,0.05,econ-wm1,EGND,260,210,0.8076923076923077,26.08284592628479,plotted,source-reported runtime; not prefix-scaled,210,86400,included
+unit,0.05,dimacs10-celegansneural,EGND,297,272,0.9158249158249159,29.648054599761963,plotted,source-reported runtime; not prefix-scaled,272,86400,included
+unit,0.05,corruption,EGND,309,167,0.540453074433657,45.44465470314026,plotted,source-reported runtime; not prefix-scaled,167,86400,included
+unit,0.05,inf-USAir97,EGND,332,235,0.7078313253012049,21.86176061630249,plotted,source-reported runtime; not prefix-scaled,235,86400,included
+unit,0.05,london_transport_multiplex_aggr,EGND,369,127,0.34417344173441733,10.908028602600098,plotted,source-reported runtime; not prefix-scaled,127,86400,included
+unit,0.05,arenas-meta,EGND,453,362,0.7991169977924945,19.258215188980103,plotted,source-reported runtime; not prefix-scaled,362,86400,included
+unit,0.05,moreno_crime_projected,EGND,754,29,0.038461538461538464,78.12369012832642,plotted,source-reported runtime; not prefix-scaled,29,86400,included
+unit,0.05,librec-filmtrust-trust,EGND,874,267,0.30549199084668194,42.76059937477112,plotted,source-reported runtime; not prefix-scaled,267,86400,included
+unit,0.05,power-eris1176,EGND,1176,291,0.24744897959183673,218.64242148399353,plotted,source-reported runtime; not prefix-scaled,291,86400,included
+unit,0.05,dimacs10-polblogs,EGND,1224,1070,0.8741830065359477,350.86774945259094,plotted,source-reported runtime; not prefix-scaled,1070,86400,included
+unit,0.05,eu-powergrid,EGND,1467,43,0.02931152010906612,178.8954746723175,plotted,source-reported runtime; not prefix-scaled,43,86400,included
+unit,0.05,opsahl-ucsocial,EGND,1899,1490,0.784623486045287,297.73314809799194,plotted,source-reported runtime; not prefix-scaled,1490,86400,included
+unit,0.05,maayan-figeys,EGND,2239,811,0.36221527467619474,108.56344532966614,plotted,source-reported runtime; not prefix-scaled,811,86400,included
+unit,0.05,petster-hamster,EGND,2426,1691,0.6970321516900247,432.00187635421753,plotted,source-reported runtime; not prefix-scaled,1691,86400,included
+unit,0.05,web-EPA,EGND,4271,2433,0.5696558183095294,352.33845829963684,plotted,source-reported runtime; not prefix-scaled,2433,86400,included
+unit,0.05,subelj_jung-j_jung-j,EGND,6120,2643,0.43186274509803924,2321.077697277069,plotted,source-reported runtime; not prefix-scaled,2643,86400,included
+unit,0.05,dblp-cite,EGND,12591,9483,0.7531570169168453,12526.997101306915,plotted,source-reported runtime; not prefix-scaled,9483,86400,included
+unit,0.05,linux,EGND,30837,15709,0.5094205013457859,57797.34340453148,plotted,source-reported runtime; not prefix-scaled,15709,86400,included
+unit,0.05,wordnet-words,EGND,146005,,,,missing_solution,,,86400,missing_solution
+unit,0.05,loc-gowalla,EGND,196591,,,,missing_solution,,,86400,missing_solution
+unit,0.10,moreno_train_train,EGND,64,37,0.578125,2.719702959060669,plotted,source-reported runtime; not prefix-scaled,37,86400,included
+unit,0.10,foodweb-baydry,EGND,128,114,0.890625,18.768159866333008,plotted,source-reported runtime; not prefix-scaled,114,86400,included
+unit,0.10,foodweb-baywet,EGND,128,114,0.890625,18.100607872009277,plotted,source-reported runtime; not prefix-scaled,114,86400,included
+unit,0.10,maayan-foodweb,EGND,183,162,0.8852459016393442,30.008720874786377,plotted,source-reported runtime; not prefix-scaled,162,86400,included
+unit,0.10,econ-wm1,EGND,260,195,0.75,26.08284592628479,plotted,source-reported runtime; not prefix-scaled,195,86400,included
+unit,0.10,dimacs10-celegansneural,EGND,297,249,0.8383838383838383,29.648054599761963,plotted,source-reported runtime; not prefix-scaled,249,86400,included
+unit,0.10,corruption,EGND,309,31,0.10032362459546926,45.44465470314026,plotted,source-reported runtime; not prefix-scaled,31,86400,included
+unit,0.10,inf-USAir97,EGND,332,164,0.4939759036144578,21.86176061630249,plotted,source-reported runtime; not prefix-scaled,164,86400,included
+unit,0.10,london_transport_multiplex_aggr,EGND,369,19,0.051490514905149054,10.908028602600098,plotted,source-reported runtime; not prefix-scaled,19,86400,included
+unit,0.10,arenas-meta,EGND,453,309,0.6821192052980133,19.258215188980103,plotted,source-reported runtime; not prefix-scaled,309,86400,included
+unit,0.10,moreno_crime_projected,EGND,754,12,0.015915119363395226,78.12369012832642,plotted,source-reported runtime; not prefix-scaled,12,86400,included
+unit,0.10,librec-filmtrust-trust,EGND,874,13,0.014874141876430207,42.76059937477112,plotted,source-reported runtime; not prefix-scaled,13,86400,included
+unit,0.10,power-eris1176,EGND,1176,78,0.0663265306122449,218.64242148399353,plotted,source-reported runtime; not prefix-scaled,78,86400,included
+unit,0.10,dimacs10-polblogs,EGND,1224,925,0.755718954248366,350.86774945259094,plotted,source-reported runtime; not prefix-scaled,925,86400,included
+unit,0.10,eu-powergrid,EGND,1467,14,0.00954328561690525,178.8954746723175,plotted,source-reported runtime; not prefix-scaled,14,86400,included
+unit,0.10,opsahl-ucsocial,EGND,1899,1267,0.6671932596103213,297.73314809799194,plotted,source-reported runtime; not prefix-scaled,1267,86400,included
+unit,0.10,maayan-figeys,EGND,2239,9,0.00401965163019205,108.56344532966614,plotted,source-reported runtime; not prefix-scaled,9,86400,included
+unit,0.10,petster-hamster,EGND,2426,1262,0.5201978565539983,432.00187635421753,plotted,source-reported runtime; not prefix-scaled,1262,86400,included
+unit,0.10,web-EPA,EGND,4271,766,0.17934909857176307,352.33845829963684,plotted,source-reported runtime; not prefix-scaled,766,86400,included
+unit,0.10,subelj_jung-j_jung-j,EGND,6120,57,0.009313725490196078,2321.077697277069,plotted,source-reported runtime; not prefix-scaled,57,86400,included
+unit,0.10,dblp-cite,EGND,12591,7346,0.5834326105948694,12526.997101306915,plotted,source-reported runtime; not prefix-scaled,7346,86400,included
+unit,0.10,linux,EGND,30837,38,0.0012322858903265558,57797.34340453148,plotted,source-reported runtime; not prefix-scaled,38,86400,included
+unit,0.10,wordnet-words,EGND,146005,,,,missing_solution,,,86400,missing_solution
+unit,0.10,loc-gowalla,EGND,196591,,,,missing_solution,,,86400,missing_solution
+degree_original_normalized,0.05,arenas-meta,EGND,453,394,0.869757174392936,26.536653079092503,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,394,86400,included
+degree_original_normalized,0.05,corruption,EGND,309,233,0.7540453074433657,15.008292622864246,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,233,86400,included
+degree_original_normalized,0.05,dblp-cite,EGND,12591,10788,0.856802477960448,25609.341838479042,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,10788,86400,included
+degree_original_normalized,0.05,dimacs10-celegansneural,EGND,297,262,0.8821548821548821,15.551967725157738,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,262,86400,included
+degree_original_normalized,0.05,dimacs10-polblogs,EGND,1224,1029,0.8406862745098039,540.4156191647053,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,1029,86400,included
+degree_original_normalized,0.05,econ-wm1,EGND,260,177,0.6807692307692308,14.883433923125267,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,177,86400,included
+degree_original_normalized,0.05,eu-powergrid,EGND,1467,498,0.3394683026584867,80.8414795845747,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,498,86400,included
+degree_original_normalized,0.05,foodweb-baydry,EGND,128,113,0.8828125,6.95329038053751,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,113,86400,included
+degree_original_normalized,0.05,foodweb-baywet,EGND,128,113,0.8828125,6.7603094801306725,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,113,86400,included
+degree_original_normalized,0.05,inf-USAir97,EGND,332,286,0.8614457831325302,17.667132899165154,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,286,86400,included
+degree_original_normalized,0.05,librec-filmtrust-trust,EGND,874,503,0.5755148741418764,16.706475377082825,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,503,86400,included
+degree_original_normalized,0.05,linux,EGND,30837,,,86400.10314814746,missing_solution,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,,86400,source_timeout
+degree_original_normalized,0.05,loc-gowalla,EGND,196591,,,86400.07105138153,missing_solution,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,,86400,source_timeout
+degree_original_normalized,0.05,london_transport_multiplex_aggr,EGND,369,245,0.6639566395663956,6.754416182637215,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,245,86400,included
+degree_original_normalized,0.05,maayan-figeys,EGND,2239,1986,0.8870031263957123,360.3649859651923,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,1986,86400,included
+degree_original_normalized,0.05,maayan-foodweb,EGND,183,160,0.8743169398907104,11.396392352879047,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,160,86400,included
+degree_original_normalized,0.05,moreno_crime_projected,EGND,754,532,0.7055702917771883,66.56160119920969,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,532,86400,included
+degree_original_normalized,0.05,moreno_train_train,EGND,64,55,0.859375,0.7982023879885674,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,55,86400,included
+degree_original_normalized,0.05,opsahl-ucsocial,EGND,1899,1604,0.8446550816219063,853.020390227437,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,1604,86400,included
+degree_original_normalized,0.05,petster-hamster,EGND,2426,1612,0.6644682605111294,810.1523044407368,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,1612,86400,included
+degree_original_normalized,0.05,power-eris1176,EGND,1176,218,0.18537414965986396,293.95803915709257,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,218,86400,included
+degree_original_normalized,0.05,subelj_jung-j_jung-j,EGND,6120,5172,0.8450980392156863,8440.431000977755,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,5172,86400,included
+degree_original_normalized,0.05,web-EPA,EGND,4271,3872,0.90657925544369,1191.9671377763152,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,3872,86400,included
+degree_original_normalized,0.05,wordnet-words,EGND,146005,,,86400.07100944966,missing_solution,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,,86400,source_timeout
+degree_original_normalized,0.10,arenas-meta,EGND,453,353,0.7792494481236203,26.603390835225582,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,353,86400,included
+degree_original_normalized,0.10,corruption,EGND,309,121,0.39158576051779936,20.015468530356884,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,121,86400,included
+degree_original_normalized,0.10,dblp-cite,EGND,12591,9953,0.7904852672543881,25692.23330551386,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,9953,86400,included
+degree_original_normalized,0.10,dimacs10-celegansneural,EGND,297,241,0.8114478114478114,15.780794575810432,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,241,86400,included
+degree_original_normalized,0.10,dimacs10-polblogs,EGND,1224,855,0.6985294117647058,560.4530900120735,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,855,86400,included
+degree_original_normalized,0.10,econ-wm1,EGND,260,118,0.45384615384615384,24.888831056654453,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,118,86400,included
+degree_original_normalized,0.10,eu-powergrid,EGND,1467,191,0.1301976823449216,43.69340414553881,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,191,86400,included
+degree_original_normalized,0.10,foodweb-baydry,EGND,128,103,0.8046875,8.893105015158653,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,103,86400,included
+degree_original_normalized,0.10,foodweb-baywet,EGND,128,104,0.8125,8.568190485239029,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,104,86400,included
+degree_original_normalized,0.10,inf-USAir97,EGND,332,218,0.6566265060240963,22.910886086523533,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,218,86400,included
+degree_original_normalized,0.10,librec-filmtrust-trust,EGND,874,435,0.4977116704805492,18.718349032104015,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,435,86400,included
+degree_original_normalized,0.10,linux,EGND,30837,,,86400.04868099838,missing_solution,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,,86400,source_timeout
+degree_original_normalized,0.10,loc-gowalla,EGND,196591,,,86400.07445304841,missing_solution,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,,86400,source_timeout
+degree_original_normalized,0.10,london_transport_multiplex_aggr,EGND,369,58,0.15718157181571815,10.512992836534977,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,58,86400,included
+degree_original_normalized,0.10,maayan-figeys,EGND,2239,1813,0.8097364895042429,375.99189022928476,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,1813,86400,included
+degree_original_normalized,0.10,maayan-foodweb,EGND,183,126,0.6885245901639344,14.28558124601841,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,126,86400,included
+degree_original_normalized,0.10,moreno_crime_projected,EGND,754,257,0.34084880636604775,83.57635283470154,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,257,86400,included
+degree_original_normalized,0.10,moreno_train_train,EGND,64,45,0.703125,1.0654485449194908,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,45,86400,included
+degree_original_normalized,0.10,opsahl-ucsocial,EGND,1899,1489,0.7840968931016324,911.3542793318629,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,1489,86400,included
+degree_original_normalized,0.10,petster-hamster,EGND,2426,1435,0.5915086562242374,848.3373549729586,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,1435,86400,included
+degree_original_normalized,0.10,power-eris1176,EGND,1176,75,0.06377551020408163,368.99247308820486,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,75,86400,included
+degree_original_normalized,0.10,subelj_jung-j_jung-j,EGND,6120,4507,0.7364379084967321,8610.646049529314,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,4507,86400,included
+degree_original_normalized,0.10,web-EPA,EGND,4271,3639,0.8520252868180754,1193.785089276731,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,3639,86400,included
+degree_original_normalized,0.10,wordnet-words,EGND,146005,,,86400.08261281997,missing_solution,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,,86400,source_timeout
+random_uniform,0.05,arenas-meta,EGND,453,360,0.7947019867549668,16.99145384132862,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,360,86400,included
+random_uniform,0.05,corruption,EGND,309,75,0.24271844660194175,17.04961345344782,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,75,86400,included
+random_uniform,0.05,dblp-cite,EGND,12591,8670,0.6885870860138193,13466.965349689126,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,8670,86400,included
+random_uniform,0.05,dimacs10-celegansneural,EGND,297,259,0.8720538720538721,13.446941547095776,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,259,86400,included
+random_uniform,0.05,dimacs10-polblogs,EGND,1224,999,0.8161764705882353,283.26462642103434,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,999,86400,included
+random_uniform,0.05,econ-wm1,EGND,260,206,0.7923076923076923,10.524953626096249,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,206,86400,included
+random_uniform,0.05,eu-powergrid,EGND,1467,41,0.02794819359236537,64.59765170514584,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,41,86400,included
+random_uniform,0.05,foodweb-baydry,EGND,128,113,0.8828125,8.109481774270535,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,113,86400,included
+random_uniform,0.05,foodweb-baywet,EGND,128,108,0.84375,7.574058912694454,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,108,86400,included
+random_uniform,0.05,inf-USAir97,EGND,332,202,0.608433734939759,11.636927403509617,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,202,86400,included
+random_uniform,0.05,librec-filmtrust-trust,EGND,874,102,0.11670480549199085,19.541567534208298,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,102,86400,included
+random_uniform,0.05,linux,EGND,30837,,,86400.1071517393,missing_solution,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,,86400,source_timeout
+random_uniform,0.05,loc-gowalla,EGND,196591,,,86400.09074337035,missing_solution,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,,86400,source_timeout
+random_uniform,0.05,london_transport_multiplex_aggr,EGND,369,30,0.08130081300813008,10.539572298526764,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,30,86400,included
+random_uniform,0.05,maayan-figeys,EGND,2239,943,0.4211701652523448,144.74075987190008,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,943,86400,included
+random_uniform,0.05,maayan-foodweb,EGND,183,169,0.9234972677595629,6.6723842695355415,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,169,86400,included
+random_uniform,0.05,moreno_crime_projected,EGND,754,22,0.029177718832891247,45.17079555243254,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,22,86400,included
+random_uniform,0.05,moreno_train_train,EGND,64,53,0.828125,0.8015629947185516,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,53,86400,included
+random_uniform,0.05,opsahl-ucsocial,EGND,1899,1513,0.7967351237493417,451.8419295921922,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,1513,86400,included
+random_uniform,0.05,petster-hamster,EGND,2426,1563,0.6442704039571311,462.8864004909992,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,1563,86400,included
+random_uniform,0.05,power-eris1176,EGND,1176,130,0.11054421768707483,193.4458116889,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,130,86400,included
+random_uniform,0.05,subelj_jung-j_jung-j,EGND,6120,5254,0.8584967320261437,3248.3315322622657,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,5254,86400,included
+random_uniform,0.05,web-EPA,EGND,4271,2374,0.5558417232498244,534.594848588109,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,2374,86400,included
+random_uniform,0.05,wordnet-words,EGND,146005,,,86400.03899849951,missing_solution,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,,86400,source_timeout
+random_uniform,0.10,arenas-meta,EGND,453,301,0.6644591611479028,19.270517796278,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,301,86400,included
+random_uniform,0.10,corruption,EGND,309,26,0.08414239482200647,27.953867442905903,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,26,86400,included
+random_uniform,0.10,dblp-cite,EGND,12591,6747,0.5358589468668096,13548.137808464468,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,6747,86400,included
+random_uniform,0.10,dimacs10-celegansneural,EGND,297,249,0.8383838383838383,14.247431851923466,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,249,86400,included
+random_uniform,0.10,dimacs10-polblogs,EGND,1224,920,0.7516339869281046,303.1988055109978,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,920,86400,included
+random_uniform,0.10,econ-wm1,EGND,260,182,0.7,11.795524075627327,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,182,86400,included
+random_uniform,0.10,eu-powergrid,EGND,1467,41,0.02794819359236537,64.52418838441372,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,41,86400,included
+random_uniform,0.10,foodweb-baydry,EGND,128,99,0.7734375,8.516855418682098,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,99,86400,included
+random_uniform,0.10,foodweb-baywet,EGND,128,101,0.7890625,8.823947831988335,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,101,86400,included
+random_uniform,0.10,inf-USAir97,EGND,332,181,0.5451807228915663,13.403348945081234,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,181,86400,included
+random_uniform,0.10,librec-filmtrust-trust,EGND,874,16,0.018306636155606407,18.450682565569878,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,16,86400,included
+random_uniform,0.10,linux,EGND,30837,,,86400.03683253378,missing_solution,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,,86400,source_timeout
+random_uniform,0.10,loc-gowalla,EGND,196591,,,86400.11109699309,missing_solution,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,,86400,source_timeout
+random_uniform,0.10,london_transport_multiplex_aggr,EGND,369,9,0.024390243902439025,13.349488385021687,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,9,86400,included
+random_uniform,0.10,maayan-figeys,EGND,2239,5,0.0022331397945511387,152.13784018158913,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,5,86400,included
+random_uniform,0.10,maayan-foodweb,EGND,183,152,0.8306010928961749,8.870237924158573,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,152,86400,included
+random_uniform,0.10,moreno_crime_projected,EGND,754,10,0.013262599469496022,55.51608868688345,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,10,86400,included
+random_uniform,0.10,moreno_train_train,EGND,64,30,0.46875,1.048833280801773,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,30,86400,included
+random_uniform,0.10,opsahl-ucsocial,EGND,1899,1273,0.6703528172722486,470.9949655160308,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,1273,86400,included
+random_uniform,0.10,petster-hamster,EGND,2426,1285,0.5296784830997526,471.1808327138424,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,1285,86400,included
+random_uniform,0.10,power-eris1176,EGND,1176,44,0.03741496598639456,278.39243199676275,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,44,86400,included
+random_uniform,0.10,subelj_jung-j_jung-j,EGND,6120,2989,0.4883986928104575,3425.075791992247,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,2989,86400,included
+random_uniform,0.10,web-EPA,EGND,4271,20,0.004682744088035589,686.1323347315192,plotted,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,20,86400,included
+random_uniform,0.10,wordnet-words,EGND,146005,,,86400.10475238413,missing_solution,complete original 1000-member EGND ensemble generation and collection; offline audit excluded,,86400,source_timeout
