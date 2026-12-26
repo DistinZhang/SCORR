@@ -2,7 +2,7 @@
 
 **Structure and Cost-guided Optimization of Removal and Restoration** is a population-based search algorithm for budget-constrained network dismantling. Given an undirected graph, node costs and a budget, SCORR selects nodes to remove so that the largest connected component (LCC) of the remaining graph is as small as possible.
 
-This repository accompanies *Bidirectional structural feedback between node removal and restoration for budget-constrained network dismantling* by Jie Zhang, Yatai Ji, Tao Wang, Rui Wang, Xin Lu and Hua He.
+This repository accompanies *Bidirectional structural feedback between node removal and restoration for budget-constrained network dismantling* by Jie Zhang, Yatai Ji, Ning Xi, Tao Wang, Xin Lu and Hua He.
 
 [Installation](#installation) · [Quick checks](#quick-checks) · [Repository layout](#repository-layout) · [Algorithm](#algorithm) · [Experiments](#experiments) · [License](#license)
 
